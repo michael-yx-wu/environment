@@ -18,20 +18,27 @@ if $IS_MACOS; then
         bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     fi
 
+    # Make brew available in the current shell
+    eval "$(/opt/homebrew/bin/brew shellenv)"
+
     export HOMEBREW_NO_AUTO_UPDATE=1
-    brew install git
-    brew install git-lfs
-    brew install bash
-    brew install bash-completion
-    brew install vim
-    brew install nodenv
-    brew install jenv
-    brew install pyenv
-    brew install shellcheck
-    brew install diff-so-fancy
-    brew tap gdubw/gng && brew install gng
-    brew tap homebrew/cask-versions
-    brew install corretto17
+    brew install --no-ask git
+    brew install --no-ask git-lfs
+    brew install --no-ask bash
+    brew install --no-ask bash-completion
+    brew install --no-ask vim
+    brew install --no-ask nodenv
+    brew install --no-ask jenv
+    brew install --no-ask pyenv
+    brew install --no-ask shellcheck
+    brew install --no-ask diff-so-fancy
+    brew trust --formula gdubw/gng/gng && brew tap gdubw/gng && brew install --no-ask gng
+
+    sudo chsh -s "$(brew --prefix)/bin/bash" "$USER"
+
+    # Fast key repeat
+    defaults write -g InitialKeyRepeat -int 0
+    defaults write -g KeyRepeat -int 1
 elif [ -x "$(command -v apt-get)" ]; then
     sudo add-apt-repository -y ppa:aos1/diff-so-fancy
     sudo apt-get update -y

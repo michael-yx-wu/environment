@@ -32,3 +32,7 @@
 0. Set hostname
 
 0. Install [Fira Code](https://github.com/tonsky/FiraCode)
+
+0. Install IntelliJ and import settings
+
+0. Install VSCode and import settings
