@@ -38,6 +38,8 @@
 	<false/>
 	<key>CheckTestRelease</key>
 	<false/>
+	<key>ClaudeCodeWorkgroupUpsellSuppressed</key>
+	<true/>
 	<key>ClickToSelectCommand</key>
 	<false/>
 	<key>ClosingHotkeySwitchesSpaces</key>
@@ -72,6 +74,8 @@
 	<false/>
 	<key>FsTabDelay</key>
 	<real>1</real>
+	<key>GitTimeout</key>
+	<real>8</real>
 	<key>GlobalKeyMap</key>
 	<dict>
 		<key>0x68-0x40000</key>
@@ -629,7 +633,7 @@
 			<key>Show Offscreen Command line</key>
 			<false/>
 			<key>Show Status Bar</key>
-			<true/>
+			<false/>
 			<key>Silence Bell</key>
 			<true/>
 			<key>Smart Cursor Color</key>
